@@ -25,6 +25,11 @@ const intro =
  * uppdragsfilen utan att någon behöver läsa JSX. */
 const primaryActionText = 'Se mina projekt';
 const secondaryActionText = 'Kontakta mig';
+const cvActionText = 'Ladda ner CV';
+
+/* CV:t ligger i public/ och serveras som det är. download-attributet gör att
+ * webbläsaren sparar filen i stället för att öppna den. */
+const cvHref = '/assets/cv/Jelal_Qaiumi_CV.pdf';
 
 /* sizes beskriver bildens RITADE bredd, inte lådans: object-fit: cover ritar
  * bilden bredare än lådan när lådan är smalare än bildens format, och då ska
@@ -90,6 +95,9 @@ function Hero() {
             </a>
             <a className={styles.actionSecondary} href={`#${CONTACT_ID}`}>
               {secondaryActionText}
+            </a>
+            <a className={styles.actionSecondary} href={cvHref} download>
+              {cvActionText}
             </a>
           </div>
         </div>
